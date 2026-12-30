@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-decision-scrimmage"
+version = "0.1.0"
+description = "A synthetic information and risk-policy exercise"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2.14.4,<3", "pydantic-ai-slim[openai,anthropic]>=2.47.0,<2.48"]
+
+[project.scripts]
+scrimmage = "scrimmage.cli:main"
+
+[tool.setuptools]
+packages = ["scrimmage"]

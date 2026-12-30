@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.config/
+.mlflow/
+mlruns/
+mlflow.db
+*[Tt][Ee][Ll][Ee][Mm][Ee][Tt][Rr][Yy]*
+runs/
+.test-tmp/
+build/
+dist/
